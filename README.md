@@ -1,4 +1,7 @@
-**Splitly** is designed to take the headache out of sharing expenses. Whether you're splitting rent with roommates, splitting a dinner bill, or sharing costs on a group trip, Splitly automatically tracks exactly who owes what so you don't have to.
+Splitting receipts and bills is now easier with **Splitly**
+
+**Splitly** is designed to take the headache out of sharing expenses. Whether you're splitting rent with roommates, splitting a dinner bill, or sharing costs on a group trip, Splitly automatically helps split bills/receipts, automatically calculates taxes and who owes what so you don't have to.
+
 
 ## 📸 Screenshots
 
