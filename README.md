@@ -1,4 +1,4 @@
-<h3> Splitting receipts and bills is now easier with Splitly </h3>
+<h3> Splitting receipts and bills with friends is now easier with Splitly </h3>
 
 **Splitly** is designed to take the headache out of sharing expenses. When splitting dinner/groceries bill, Splitly calculates Taxes/services and does the calculation for spliting, provides payment using Instapay to split the headache, you just take a screenshot of the receipt/bill and leave the rest to Splitly to handle calculation/payment and keep track of older receipts/expenses  :)
 
