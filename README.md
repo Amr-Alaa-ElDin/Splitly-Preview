@@ -21,7 +21,7 @@
 
 ## 🚀 Getting Started
 
-1) Download apk
+1) Download apk (not released yet)
 2) Login/register
 3) Scan
 4) Share and split
