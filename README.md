@@ -5,11 +5,11 @@
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="images/2.jpeg" alt="Read Receipt" width="250"/>
+  <img src="images/1.png" alt="Read Receipt" width="250"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="images/3.jpeg" alt="Modify/fix typos in Receipt" width="250"/>
+  <img src="images/2.png" alt="Modify/fix typos in Receipt" width="250"/>
     &nbsp;&nbsp;&nbsp;
-  <img src="images/4.jpeg" alt="Shared split page" width="250"/>
+  <img src="images/3.png" alt="Shared split page" width="250"/>
 </div>
 
 ## ✨ Key Features
