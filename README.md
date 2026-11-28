@@ -7,11 +7,11 @@
 *(Replace the placeholder links below with the actual paths to your image files)*
 
 <div align="center">
-  <img src="path/to/your/image1.png" alt="Splitly Dashboard" width="250"/>
+  <img src="images/2.jpg" alt="Read Receipt" width="250"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="path/to/your/image2.png" alt="Add Expense Screen" width="250"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="path/to/your/image3.png" alt="Group Balances" width="250"/>
+  <img src="images/3.jpg" alt="Modify/fix typos in Receipt" width="250"/>
+    &nbsp;&nbsp;&nbsp;
+  <img src="images/4.jpg" alt="Shared split page" width="250"/>
 </div>
 
 ## ✨ Key Features
