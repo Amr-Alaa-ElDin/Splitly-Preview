@@ -4,14 +4,12 @@
 
 ## 📸 Screenshots
 
-*(Replace the placeholder links below with the actual paths to your image files)*
-
 <div align="center">
-  <img src="images/2.jpg" alt="Read Receipt" width="250"/>
+  <img src="images/2.jpeg" alt="Read Receipt" width="250"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="images/3.jpg" alt="Modify/fix typos in Receipt" width="250"/>
+  <img src="images/3.jpeg" alt="Modify/fix typos in Receipt" width="250"/>
     &nbsp;&nbsp;&nbsp;
-  <img src="images/4.jpg" alt="Shared split page" width="250"/>
+  <img src="images/4.jpeg" alt="Shared split page" width="250"/>
 </div>
 
 ## ✨ Key Features
@@ -23,7 +21,10 @@
 
 ## 🚀 Getting Started
 
-*(Add brief instructions here on how someone can run your project locally, or a link to download the app)*
+1) Download apk
+2) Login/register
+3) Scan
+4) Share and split
 
 ## 🛠️ Tech Stack
 
