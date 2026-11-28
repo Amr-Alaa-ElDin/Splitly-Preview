@@ -1,5 +1,3 @@
-# Splitly 💸
-
 **Splitly** is designed to take the headache out of sharing expenses. Whether you're splitting rent with roommates, splitting a dinner bill, or sharing costs on a group trip, Splitly automatically tracks exactly who owes what so you don't have to.
 
 ## 📸 Screenshots
@@ -14,8 +12,8 @@
 
 ## ✨ Key Features
 
-* **Group Expenses:** Create dedicated groups for roommates, trips, or events.
-* **Smart Math:** Automatically calculates the easiest way to settle up, minimizing total transactions.
+* **Easy Split:** Take 
+* **Smart Math:** Automatically calculates t.
 * **Activity History:** A clear, easy-to-read ledger of who paid for what.
 * **Simple Interface:** Fast and intuitive, so you can add an expense in seconds.
 
@@ -23,11 +21,11 @@
 
 1) Download apk (not released yet)
 2) Login/register
-3) Scan
-4) Share and split
+3) Ai reads receipt
+4) Share receipt and split
 
 ## 🛠️ Tech Stack
 
-* Flutter *
-* Firebase *
+* Flutter
+* Firebase
 
